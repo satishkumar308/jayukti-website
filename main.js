@@ -466,7 +466,7 @@ function initJayuktiChatbot() {
         }
 
         // 5. Leadership Team
-        if (q.includes('leader') || q.includes('director') || q.includes('founder') || q.includes('management') || q.includes('team') || q.includes('md') || q.includes('ceo') || q.includes('cto') || q.includes('who is') || q.includes('jayasree') || q.includes('chandra') || q.includes('satish') || q.includes('vijaya') || q.includes('mastanamma') || q.includes('varshini')) {
+        if (q.includes('leader') || q.includes('director') || q.includes('founder') || q.includes('management') || q.includes('team') || q.includes('md') || q.includes('ceo') || q.includes('cto') || q.includes('who is') || q.includes('jayasree') || q.includes('chandra') || q.includes('satish') || q.includes('vijaya') || q.includes('mastanamma') || q.includes('swarna')) {
             return `
                 <p><strong>Jayukti Leadership Team:</strong></p>
                 <ol style="margin-left: 18px; padding: 0;">
@@ -474,8 +474,8 @@ function initJayuktiChatbot() {
                     <li><strong>Dr. M. Chandra Sekhar</strong> – Director</li>
                     <li><strong>Satish Kumar Mirtipati</strong> – Chief Executive Officer (CEO) &amp; CTO</li>
                     <li><strong>Krovidi Ellari Vijaya Latha</strong> – Director</li>
+                    <li><strong>B. Swarna <small>(MBA)</small></strong> – Director</li>
                     <li><strong>Dr. D Mastanamma</strong> – Director</li>
-                    <li><strong>M Siri Varshini</strong> – Manager</li>
                 </ol>
                 <p>You can read their full bios on our <a href="leadership.html">Leadership page</a>.</p>
                 ${renderSuggestedChips(['Contact the leadership', 'Explore business verticals'])}
